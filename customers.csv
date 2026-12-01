@@ -1,0 +1,13 @@
+customer_id,signup_date,churn_date,plan_tier,acquisition_channel,country
+C001,2025-01-10,,Pro,Organic Search,India
+C002,2025-01-15,2025-04-20,Starter,Paid Ads,USA
+C003,2025-02-01,,Enterprise,Referral,UK
+C004,2025-02-12,2025-03-18,Starter,Paid Ads,India
+C005,2025-02-20,,Pro,Organic Search,Germany
+C006,2025-03-05,2025-07-10,Pro,Referral,USA
+C007,2025-03-18,,Starter,Organic Search,India
+C008,2025-04-02,,Enterprise,Paid Ads,USA
+C009,2025-04-14,2025-06-25,Starter,Paid Ads,Canada
+C010,2025-05-01,,Pro,Referral,India
+C011,2025-05-19,2025-08-30,Pro,Organic Search,UK
+C012,2025-06-08,,Starter,Paid Ads,India
